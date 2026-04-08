@@ -1,36 +1,96 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# test-open-inspect
+
+A [Next.js](https://nextjs.org) project built with modern tooling and best practices for testing and code quality.
+
+## Project Overview
+
+This is a full-stack Next.js application bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app). It demonstrates a modern development setup using TypeScript, Tailwind CSS, and ESLint for a type-safe, well-styled, and linted codebase.
+
+## Tech Stack
+
+- **Framework**: Next.js 16.2.2
+- **Language**: TypeScript 5
+- **UI Framework**: React 19.2.4
+- **Styling**: Tailwind CSS 4 with PostCSS
+- **Linting**: ESLint 9 with Next.js configuration
+- **Package Manager**: npm (npm 10+)
+
+## Project Structure
+
+```
+src/
+├── app/
+│   ├── layout.tsx      # Root layout component
+│   └── page.tsx        # Home page
+```
+
+The project uses Next.js App Router conventions with a minimal structure focused on clarity and scalability.
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 18+ 
+- npm 10+ (or yarn/pnpm/bun)
+
+### Installation
+
+```bash
+npm install
+```
+
+### Development Server
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser to see the application.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The page will auto-reload as you edit files in `src/app/`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Available Scripts
+
+- `npm run dev` - Start the development server
+- `npm run build` - Create an optimized production build
+- `npm start` - Start the production server
+- `npm run lint` - Run ESLint to check code quality
+
+## Code Quality
+
+This project includes ESLint configuration to maintain code quality standards. Run the linter with:
+
+```bash
+npm run lint
+```
+
+## Styling
+
+The project uses Tailwind CSS 4 with PostCSS for utility-first CSS styling. Font optimization is handled automatically by Next.js using the Geist font family.
 
 ## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+- [Next.js Documentation](https://nextjs.org/docs) - comprehensive Next.js features and API reference
+- [React Documentation](https://react.dev) - React fundamentals and hooks
+- [Tailwind CSS](https://tailwindcss.com) - utility-first CSS framework
+- [TypeScript](https://www.typescriptlang.org) - type safety for JavaScript
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The easiest way to deploy is using the [Vercel Platform](https://vercel.com) (creators of Next.js):
 
-## Deploy on Vercel
+```bash
+npm run build
+npm start
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+For detailed deployment instructions, see the [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Contributing
+
+Contributions are welcome! Please ensure:
+- Code passes ESLint checks
+- TypeScript compilation is successful
+- Your changes follow the existing code style
